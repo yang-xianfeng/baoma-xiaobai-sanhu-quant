@@ -1,22 +1,22 @@
 {
   "schema_version": "2.1",
   "version": "2.1_quant",
-  "market_date": "2026-11-30",
-  "data_status": "finalized",
-  "session_mode": "close",
-  "session_title": "收盘结算版 · 全市场横截面定稿",
+  "market_date": "2026-12-01",
+  "data_status": "provisional",
+  "session_mode": "intraday_preview",
+  "session_title": "盘中预览 · 未收盘定稿",
   "revision": "",
-  "updated_at": "2026-11-30T16:50:49.373227+08:00",
-  "updated_at_cst": "2026-11-30 16:50:49 CST",
+  "updated_at": "2026-12-01T04:25:39.129413+08:00",
+  "updated_at_cst": "2026-12-01 04:25:39 CST",
   "scores": {
-    "composite": 69.1,
+    "composite": 83.2,
     "baoma": 63.6,
-    "novice": 93.0,
-    "retail": 55.2
+    "novice": 93.5,
+    "retail": 90.3
   },
-  "confidence": 97.0,
+  "confidence": 72.9,
   "coverage": {
-    "retail": 1.0,
+    "retail": 0.6,
     "baoma": 1.0,
     "novice": 1.0
   },
@@ -26,7 +26,7 @@
     "novice": false
   },
   "signals": {
-    "order_flow_imbalance": 2.6,
+    "order_flow_imbalance": 50.0,
     "advance_breadth": 90.4,
     "liquidity_turnover": 90.1,
     "margin_leverage": 95.8,
@@ -34,14 +34,11 @@
     "turnover_heat": 82.7,
     "margin_velocity": 15.4,
     "lock_success": 86.9,
-    "microcap_premium": 94.9,
+    "microcap_premium": 96.4,
     "limit_up_heat": 100.0
   },
   "raw_signals": {
-    "rofi": {
-      "divergence_ratio_pct": -3.3312,
-      "retail_ratio_pct": -1.2587
-    },
+    "rofi": null,
     "breadth": {
       "advances": 4958,
       "declines": 524
@@ -81,7 +78,7 @@
     },
     "microcap_premium": {
       "spread_pct": 3.41,
-      "z": 2.519
+      "z": 2.752
     },
     "limit_heat": {
       "limit_up_count": 226,
@@ -91,14 +88,11 @@
   "factor_detail": {
     "retail": {
       "rofi": {
-        "score": 2.6,
-        "raw": {
-          "divergence_ratio_pct": -3.3312,
-          "retail_ratio_pct": -1.2587
-        },
-        "available": true,
+        "score": null,
+        "raw": null,
+        "available": false,
         "estimated": false,
-        "detail": "small-minus-main net flow / full-market turnover"
+        "detail": "order flow unavailable"
       },
       "breadth": {
         "score": 90.4,
@@ -184,10 +178,10 @@
         "detail": "100 - broken-board rate"
       },
       "spread": {
-        "score": 94.9,
+        "score": 96.4,
         "raw": {
           "spread_pct": 3.41,
-          "z": 2.519
+          "z": 2.752
         },
         "available": true,
         "estimated": false,
@@ -207,9 +201,8 @@
   },
   "weights_used": {
     "retail": {
-      "rofi": 0.4,
-      "breadth": 0.35,
-      "liquidity": 0.25
+      "breadth": 0.5833,
+      "liquidity": 0.4167
     },
     "baoma": {
       "margin": 0.35,
@@ -224,11 +217,11 @@
     }
   },
   "status": {
-    "level": "overheated",
-    "tag": "投机升温 / 赚钱效应扩散",
-    "badge_class": "badge-warning",
-    "summary": "市场广度与赚钱效应活跃，散户跟风买入意愿充沛，短线题材弹性放大，注意去弱留强。",
-    "action": "顺势跟踪 · 严设止盈保护",
+    "level": "extreme_euphoria",
+    "tag": "极度狂热 / 见顶预警",
+    "badge_class": "badge-danger",
+    "summary": "宝妈入场与场外追涨情绪达历史极值，主力大单派发，两融与投机杠杆偏离度过高，进入顶部防御区间。（盘中预览，收盘后会自动定稿，请勿据此执行收盘策略。）",
+    "action": "预览模式 · 防守减仓 · 警惕诱多接盘",
     "confidence_warning": false
   },
   "microstructure": {
@@ -240,10 +233,10 @@
     "unchanged": 97,
     "advance_ratio_pct": 90.44,
     "retail_tail_heat_pct": 8.3,
-    "main_net_flow_billion": 481.59,
-    "retail_net_flow_billion": -292.5,
-    "flow_divergence_billion": -774.09,
-    "flow_available": true,
+    "main_net_flow_billion": null,
+    "retail_net_flow_billion": null,
+    "flow_divergence_billion": null,
+    "flow_available": false,
     "margin_balance_billion": 21142.52,
     "margin_buy_billion": 1839.01,
     "margin_buy_ratio_pct": 9.196,
@@ -270,8 +263,8 @@
       "change": 68.0,
       "pct": 1.89,
       "volume": 643970960.0,
-      "amount": 2323744372400.0,
-      "total_market_cap_billion": 644783.47
+      "amount": 2323744374600.0,
+      "total_market_cap_billion": 644783.36
     },
     "399001": {
       "code": "399001",
@@ -470,7 +463,7 @@
       "subtitle": "微盘 · 涨停 · 炸板",
       "available": true,
       "pct": 3.41,
-      "heat": 93.0,
+      "heat": 93.5,
       "net_inflow_billion": null,
       "flow_quality": "none",
       "tag": "投机升温",
@@ -1463,7 +1456,7 @@
     }
   ],
   "sectors_stale": false,
-  "sectors_source_date": "2026-11-30",
+  "sectors_source_date": "2026-12-01",
   "data_quality": {
     "sources": [
       {
@@ -1477,14 +1470,14 @@
         "name": "index_quotes",
         "status": "ok",
         "source": "Tencent",
-        "date": "2026-11-30",
+        "date": "2026-12-01",
         "detail": ""
       },
       {
         "name": "limit_pool",
         "status": "ok",
         "source": "Eastmoney push2ex",
-        "date": "2026-11-30",
+        "date": "2026-12-01",
         "detail": ""
       },
       {
@@ -1505,29 +1498,31 @@
         "name": "sectors",
         "status": "partial",
         "source": "Eastmoney+Sina",
-        "date": "2026-11-30",
+        "date": "2026-12-01",
         "detail": "200 EM + 383 Sina; flow=order_flow"
       },
       {
         "name": "universe",
         "status": "ok",
         "source": "Sina",
-        "date": "2026-11-30",
+        "date": "2026-12-01",
         "detail": "5579 active stocks"
       }
     ],
-    "missing_factors": [],
+    "missing_factors": [
+      "retail.rofi"
+    ],
     "coverage": {
-      "retail": 1.0,
+      "retail": 0.6,
       "baoma": 1.0,
       "novice": 1.0
     },
-    "confidence": 97.0
+    "confidence": 72.9
   },
   "raw_inputs": {
     "overview": {
-      "date": "2026-11-30",
-      "total_turnover": 2323744372400.0,
+      "date": "2026-12-01",
+      "total_turnover": 2323744374600.0,
       "market_turnover_rate": 2.2667,
       "total_advances": 4958,
       "total_declines": 524,
@@ -1541,8 +1536,8 @@
           "change": 68.0,
           "pct": 1.89,
           "volume": 643970960.0,
-          "amount": 2323744372400.0,
-          "total_market_cap_billion": 644783.47
+          "amount": 2323744374600.0,
+          "total_market_cap_billion": 644783.36
         },
         "399001": {
           "code": "399001",
@@ -1637,20 +1632,12 @@
         "breadth_valid": true
       },
       "breadth_source": "live_cross_section",
-      "csi2000_pct": 4.672,
-      "csi300_pct": 1.262,
+      "csi2000_pct": 4.67,
+      "csi300_pct": 1.26,
       "microcap_spread": 3.41,
-      "session": "close"
+      "session": "intraday_preview"
     },
-    "flow": {
-      "date": "2026-11-30",
-      "main_net": 48159436800.0,
-      "small_net": -29249732608.0,
-      "mid_net": -18909708288.0,
-      "super_net": 14632505344.0,
-      "large_net": 33526931456.0,
-      "divergence": -77409169408.0
-    },
+    "flow": null,
     "margin": {
       "date": "2026-11-27",
       "rzye": 2114251899756.0,
@@ -1664,7 +1651,7 @@
     "limit_pool": {
       "available": true,
       "estimated": false,
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "limit_up_count": 226,
       "broken_board_count": 34,
       "limit_down_count": 0,
