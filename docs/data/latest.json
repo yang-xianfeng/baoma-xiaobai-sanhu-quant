@@ -3,20 +3,20 @@
   "version": "2.1_quant",
   "market_date": "2026-12-01",
   "data_status": "provisional",
-  "session_mode": "intraday_preview",
-  "session_title": "盘中预览 · 未收盘定稿",
+  "session_mode": "pre_market_briefing",
+  "session_title": "盘前晨报 · 上一交易日收盘定稿 + 两融清算校准",
   "revision": "",
-  "updated_at": "2026-12-01T04:25:39.129413+08:00",
-  "updated_at_cst": "2026-12-01 04:25:39 CST",
+  "updated_at": "2026-12-02T00:26:16.966421+08:00",
+  "updated_at_cst": "2026-12-02 00:26:16 CST",
   "scores": {
-    "composite": 83.2,
-    "baoma": 63.6,
-    "novice": 93.5,
-    "retail": 90.3
+    "composite": 63.5,
+    "baoma": 69.9,
+    "novice": 52.8,
+    "retail": 66.8
   },
-  "confidence": 72.9,
+  "confidence": 87.3,
   "coverage": {
-    "retail": 0.6,
+    "retail": 1.0,
     "baoma": 1.0,
     "novice": 1.0
   },
@@ -26,90 +26,96 @@
     "novice": false
   },
   "signals": {
-    "order_flow_imbalance": 50.0,
-    "advance_breadth": 90.4,
-    "liquidity_turnover": 90.1,
-    "margin_leverage": 95.8,
-    "bias60": 37.5,
-    "turnover_heat": 82.7,
-    "margin_velocity": 15.4,
-    "lock_success": 86.9,
-    "microcap_premium": 96.4,
-    "limit_up_heat": 100.0
+    "order_flow_imbalance": 99.8,
+    "advance_breadth": 28.2,
+    "liquidity_turnover": 68.2,
+    "margin_leverage": 99.2,
+    "bias60": 35.0,
+    "turnover_heat": 63.6,
+    "margin_velocity": 79.9,
+    "lock_success": 63.1,
+    "microcap_premium": 38.5,
+    "limit_up_heat": 56.4
   },
   "raw_signals": {
-    "rofi": null,
+    "rofi": {
+      "divergence_ratio_pct": 5.3809,
+      "retail_ratio_pct": 2.4508
+    },
     "breadth": {
-      "advances": 4958,
-      "declines": 524
+      "advances": 1533,
+      "declines": 3903
     },
     "liquidity": {
-      "z": 2.405,
-      "turnover_rate": 2.2667,
-      "mean60": 1.6814
+      "z": 1.091,
+      "turnover_rate": 1.946,
+      "mean60": 1.6809
     },
     "margin_leverage": {
-      "margin_buy_ratio_pct": 9.196,
+      "margin_buy_ratio_pct": 11.798,
       "history_n": 60,
-      "margin_date": "2026-11-27"
+      "margin_date": "2026-11-30"
     },
     "bias60": {
-      "bias60_pct": -2.046,
-      "ma60": 3751.23
+      "bias60_pct": -2.469,
+      "ma60": 3745.68
     },
     "turnover_heat": {
       "liquidity": {
-        "z": 2.405,
-        "turnover_rate": 2.2667,
-        "mean60": 1.6814
+        "z": 1.091,
+        "turnover_rate": 1.946,
+        "mean60": 1.6809
       },
       "tail": {
-        "tail_heat_10_pct": 8.3,
-        "p90_turnover": 8.996
+        "tail_heat_10_pct": 6.66,
+        "p90_turnover": 7.874
       }
     },
     "margin_velocity": {
-      "margin_velocity_5d_pct": -1.702,
-      "base_date": "2026-11-20"
+      "margin_velocity_5d_pct": 1.381,
+      "base_date": "2026-11-23"
     },
     "lock_success": {
-      "broken_rate_pct": 13.08,
-      "events": 260
+      "broken_rate_pct": 36.89,
+      "events": 103
     },
     "microcap_premium": {
-      "spread_pct": 3.41,
-      "z": 2.752
+      "spread_pct": -0.606,
+      "z": -0.403
     },
     "limit_heat": {
-      "limit_up_count": 226,
-      "max_consecutive_board": 8
+      "limit_up_count": 65,
+      "max_consecutive_board": 6
     }
   },
   "factor_detail": {
     "retail": {
       "rofi": {
-        "score": null,
-        "raw": null,
-        "available": false,
+        "score": 99.8,
+        "raw": {
+          "divergence_ratio_pct": 5.3809,
+          "retail_ratio_pct": 2.4508
+        },
+        "available": true,
         "estimated": false,
-        "detail": "order flow unavailable"
+        "detail": "small-minus-main net flow / full-market turnover"
       },
       "breadth": {
-        "score": 90.4,
+        "score": 28.2,
         "raw": {
-          "advances": 4958,
-          "declines": 524
+          "advances": 1533,
+          "declines": 3903
         },
         "available": true,
         "estimated": false,
         "detail": "advance / (advance + decline)"
       },
       "liquidity": {
-        "score": 90.1,
+        "score": 68.2,
         "raw": {
-          "z": 2.405,
-          "turnover_rate": 2.2667,
-          "mean60": 1.6814
+          "z": 1.091,
+          "turnover_rate": 1.946,
+          "mean60": 1.6809
         },
         "available": true,
         "estimated": false,
@@ -118,37 +124,37 @@
     },
     "baoma": {
       "margin": {
-        "score": 95.8,
+        "score": 99.2,
         "raw": {
-          "margin_buy_ratio_pct": 9.196,
+          "margin_buy_ratio_pct": 11.798,
           "history_n": 60,
-          "margin_date": "2026-11-27"
+          "margin_date": "2026-11-30"
         },
         "available": true,
         "estimated": true,
         "detail": "rolling percentile (60d); stale 1d"
       },
       "bias": {
-        "score": 37.5,
+        "score": 35.0,
         "raw": {
-          "bias60_pct": -2.046,
-          "ma60": 3751.23
+          "bias60_pct": -2.469,
+          "ma60": 3745.68
         },
         "available": true,
         "estimated": false,
         "detail": "BIAS60 with tanh(+-8pp) mapping"
       },
       "turnover_heat": {
-        "score": 82.7,
+        "score": 63.6,
         "raw": {
           "liquidity": {
-            "z": 2.405,
-            "turnover_rate": 2.2667,
-            "mean60": 1.6814
+            "z": 1.091,
+            "turnover_rate": 1.946,
+            "mean60": 1.6809
           },
           "tail": {
-            "tail_heat_10_pct": 8.3,
-            "p90_turnover": 8.996
+            "tail_heat_10_pct": 6.66,
+            "p90_turnover": 7.874
           }
         },
         "available": true,
@@ -156,10 +162,10 @@
         "detail": "60% liquidity z + 40% turnover tail heat"
       },
       "margin_velocity": {
-        "score": 15.4,
+        "score": 79.9,
         "raw": {
-          "margin_velocity_5d_pct": -1.702,
-          "base_date": "2026-11-20"
+          "margin_velocity_5d_pct": 1.381,
+          "base_date": "2026-11-23"
         },
         "available": true,
         "estimated": false,
@@ -168,30 +174,30 @@
     },
     "novice": {
       "lock": {
-        "score": 86.9,
+        "score": 63.1,
         "raw": {
-          "broken_rate_pct": 13.08,
-          "events": 260
+          "broken_rate_pct": 36.89,
+          "events": 103
         },
         "available": true,
         "estimated": false,
         "detail": "100 - broken-board rate"
       },
       "spread": {
-        "score": 96.4,
+        "score": 38.5,
         "raw": {
-          "spread_pct": 3.41,
-          "z": 2.752
+          "spread_pct": -0.606,
+          "z": -0.403
         },
         "available": true,
         "estimated": false,
         "detail": "60% absolute + 40% rolling z (60d)"
       },
       "limit_heat": {
-        "score": 100.0,
+        "score": 56.4,
         "raw": {
-          "limit_up_count": 226,
-          "max_consecutive_board": 8
+          "limit_up_count": 65,
+          "max_consecutive_board": 6
         },
         "available": true,
         "estimated": false,
@@ -201,8 +207,9 @@
   },
   "weights_used": {
     "retail": {
-      "breadth": 0.5833,
-      "liquidity": 0.4167
+      "rofi": 0.4,
+      "breadth": 0.35,
+      "liquidity": 0.25
     },
     "baoma": {
       "margin": 0.35,
@@ -217,124 +224,124 @@
     }
   },
   "status": {
-    "level": "extreme_euphoria",
-    "tag": "极度狂热 / 见顶预警",
-    "badge_class": "badge-danger",
-    "summary": "宝妈入场与场外追涨情绪达历史极值，主力大单派发，两融与投机杠杆偏离度过高，进入顶部防御区间。（盘中预览，收盘后会自动定稿，请勿据此执行收盘策略。）",
-    "action": "预览模式 · 防守减仓 · 警惕诱多接盘",
+    "level": "neutral",
+    "tag": "情绪平衡 / 常态博弈",
+    "badge_class": "badge-primary",
+    "summary": "多空力量相对均衡，主力与散户资金流动处于正常区间，板块轮动分化，重在结构性精选。（盘中预览，收盘后会自动定稿，请勿据此执行收盘策略。）",
+    "action": "预览模式 · 中性均衡 · 聚焦主线低吸",
     "confidence_warning": false
   },
   "microstructure": {
-    "total_turnover_billion": 23237.44,
-    "market_turnover_rate_pct": 2.267,
-    "liquidity_z": 2.405,
-    "advances": 4958,
-    "declines": 524,
-    "unchanged": 97,
-    "advance_ratio_pct": 90.44,
-    "retail_tail_heat_pct": 8.3,
-    "main_net_flow_billion": null,
-    "retail_net_flow_billion": null,
-    "flow_divergence_billion": null,
-    "flow_available": false,
-    "margin_balance_billion": 21142.52,
-    "margin_buy_billion": 1839.01,
-    "margin_buy_ratio_pct": 9.196,
-    "margin_date": "2026-11-27",
+    "total_turnover_billion": 18995.65,
+    "market_turnover_rate_pct": 1.946,
+    "liquidity_z": 1.091,
+    "advances": 1533,
+    "declines": 3903,
+    "unchanged": 141,
+    "advance_ratio_pct": 28.2,
+    "retail_tail_heat_pct": 6.66,
+    "main_net_flow_billion": -556.59,
+    "retail_net_flow_billion": 465.54,
+    "flow_divergence_billion": 1022.13,
+    "flow_available": true,
+    "margin_balance_billion": 21715.17,
+    "margin_buy_billion": 2741.5,
+    "margin_buy_ratio_pct": 11.798,
+    "margin_date": "2026-11-30",
     "margin_stale_days": 1,
-    "limit_up_count": 226,
-    "broken_board_count": 34,
-    "limit_down_count": 0,
-    "broken_rate_pct": 13.08,
-    "max_consecutive_board": 8,
+    "limit_up_count": 65,
+    "broken_board_count": 38,
+    "limit_down_count": 16,
+    "broken_rate_pct": 36.89,
+    "max_consecutive_board": 6,
     "limit_pool_estimated": false,
-    "bias60_pct": -2.046,
-    "csi2000_pct": 4.67,
-    "csi300_pct": 1.26,
-    "microcap_spread_pct": 3.41,
-    "active_stocks": 5579,
+    "bias60_pct": -2.469,
+    "csi2000_pct": -1.39,
+    "csi300_pct": -0.78,
+    "microcap_spread_pct": -0.606,
+    "active_stocks": 5577,
     "universe_coverage": 1.0
   },
   "indices_overview": {
     "000001": {
       "code": "000001",
       "name": "上证指数",
-      "close": 3674.49,
-      "change": 68.0,
-      "pct": 1.89,
-      "volume": 643970960.0,
-      "amount": 2323744374600.0,
-      "total_market_cap_billion": 644783.36
+      "close": 3653.22,
+      "change": -21.27,
+      "pct": -0.58,
+      "volume": 546740435.0,
+      "amount": 1899564690600.0,
+      "total_market_cap_billion": 640655.13
     },
     "399001": {
       "code": "399001",
       "name": "深证成指",
-      "close": 11153.74,
-      "change": 339.72,
-      "pct": 3.14,
-      "volume": 768758791.0,
-      "amount": 1228924110000.0,
-      "total_market_cap_billion": 371221.52
+      "close": 11001.46,
+      "change": -152.28,
+      "pct": -1.37,
+      "volume": 658795161.0,
+      "amount": 1012268430000.0,
+      "total_market_cap_billion": 366536.43
     },
     "399006": {
       "code": "399006",
       "name": "创业板指",
-      "close": 2542.18,
-      "change": 98.22,
-      "pct": 4.02,
-      "volume": 251285653.0,
-      "amount": 648821980000.0,
-      "total_market_cap_billion": 149699.64
+      "close": 2469.09,
+      "change": -73.09,
+      "pct": -2.88,
+      "volume": 204459989.0,
+      "amount": 503982070000.0,
+      "total_market_cap_billion": 146253.77
     },
     "000300": {
       "code": "000300",
       "name": "沪深300",
-      "close": 4114.32,
-      "change": 51.26,
-      "pct": 1.26,
-      "volume": 273424267.0,
-      "amount": 703119400000.0,
-      "total_market_cap_billion": 519262.35
+      "close": 4082.27,
+      "change": -32.05,
+      "pct": -0.78,
+      "volume": 210477345.0,
+      "amount": 507622030000.0,
+      "total_market_cap_billion": 516392.66
     },
     "399303": {
       "code": "399303",
       "name": "国证2000",
-      "close": 8311.42,
-      "change": 371.01,
-      "pct": 4.67,
-      "volume": 455867803.0,
-      "amount": 654581640000.0,
-      "total_market_cap_billion": 160469.27
+      "close": 8196.32,
+      "change": -115.1,
+      "pct": -1.39,
+      "volume": 392457120.0,
+      "amount": 567552580000.0,
+      "total_market_cap_billion": 158403.86
     },
     "000688": {
       "code": "000688",
       "name": "科创50",
-      "close": 1422.0,
-      "change": 75.75,
-      "pct": 5.63,
-      "volume": 16504493.0,
-      "amount": 167405510000.0,
-      "total_market_cap_billion": 52482.3
+      "close": 1371.68,
+      "change": -50.32,
+      "pct": -3.54,
+      "volume": 11336928.0,
+      "amount": 115045500000.0,
+      "total_market_cap_billion": 50793.3
     },
     "399673": {
       "code": "399673",
       "name": "创业板50",
-      "close": 2543.83,
-      "change": 91.31,
-      "pct": 3.72,
-      "volume": 34089213.0,
-      "amount": 238280100000.0,
-      "total_market_cap_billion": 53243.2
+      "close": 2466.36,
+      "change": -77.47,
+      "pct": -3.05,
+      "volume": 25576864.0,
+      "amount": 169265970000.0,
+      "total_market_cap_billion": 51755.6
     },
     "399106": {
       "code": "399106",
       "name": "深证综指",
-      "close": 2099.84,
-      "change": 69.98,
-      "pct": 3.45,
-      "volume": 768758791.0,
-      "amount": 1228924110000.0,
-      "total_market_cap_billion": 371221.52
+      "close": 2073.37,
+      "change": -26.47,
+      "pct": -1.26,
+      "volume": 658795161.0,
+      "amount": 1012268430000.0,
+      "total_market_cap_billion": 366536.43
     }
   },
   "breadth_source": "live_cross_section",
@@ -372,12 +379,12 @@
       "name": "科创50",
       "subtitle": "科创板硬科技宽基",
       "available": true,
-      "pct": 5.63,
-      "heat": 99.6,
+      "pct": -3.54,
+      "heat": 2.8,
       "net_inflow_billion": null,
       "flow_quality": "none",
-      "tag": "领涨",
-      "tag_class": "tag-bull",
+      "tag": "领跌",
+      "tag_class": "tag-bear",
       "members": [
         "科创50"
       ],
@@ -407,12 +414,12 @@
       "name": "创业板50",
       "subtitle": "创业板成长宽基",
       "available": true,
-      "pct": 3.72,
-      "heat": 97.6,
+      "pct": -3.05,
+      "heat": 4.5,
       "net_inflow_billion": null,
       "flow_quality": "none",
-      "tag": "领涨",
-      "tag_class": "tag-bull",
+      "tag": "领跌",
+      "tag_class": "tag-bear",
       "members": [
         "创业板50"
       ],
@@ -462,14 +469,14 @@
       "name": "投机 / 炒小炒差",
       "subtitle": "微盘 · 涨停 · 炸板",
       "available": true,
-      "pct": 3.41,
-      "heat": 93.5,
+      "pct": -0.61,
+      "heat": 52.8,
       "net_inflow_billion": null,
       "flow_quality": "none",
-      "tag": "投机升温",
-      "tag_class": "tag-hot",
+      "tag": "常态博弈",
+      "tag_class": "tag-neutral",
       "members": [],
-      "detail": "微盘价差 +3.41% · 涨停 226 家 · 炸板率 13.1%",
+      "detail": "微盘价差 -0.61% · 涨停 65 家 · 炸板率 36.9%",
       "index_code": null
     },
     {
@@ -1463,14 +1470,14 @@
         "name": "capital_flow",
         "status": "ok",
         "source": "Eastmoney push2",
-        "date": "2026-11-30",
+        "date": "2026-12-01",
         "detail": "SH+SZ"
       },
       {
         "name": "index_quotes",
         "status": "ok",
         "source": "Tencent",
-        "date": "2026-12-01",
+        "date": "2026-12-02",
         "detail": ""
       },
       {
@@ -1484,179 +1491,178 @@
         "name": "margin",
         "status": "ok",
         "source": "Eastmoney datacenter",
-        "date": "2026-11-27",
+        "date": "2026-11-30",
         "detail": ""
       },
       {
         "name": "market_history",
         "status": "ok",
         "source": "Tencent newkline",
-        "date": "2026-11-30",
-        "detail": "180 trading days"
-      },
-      {
-        "name": "sectors",
-        "status": "partial",
-        "source": "Eastmoney+Sina",
         "date": "2026-12-01",
-        "detail": "200 EM + 383 Sina; flow=order_flow"
+        "detail": "180 trading days"
       },
       {
         "name": "universe",
         "status": "ok",
         "source": "Sina",
-        "date": "2026-12-01",
-        "detail": "5579 active stocks"
+        "date": "2026-12-02",
+        "detail": "5577 active stocks"
       }
     ],
-    "missing_factors": [
-      "retail.rofi"
-    ],
+    "missing_factors": [],
     "coverage": {
-      "retail": 0.6,
+      "retail": 1.0,
       "baoma": 1.0,
       "novice": 1.0
     },
-    "confidence": 72.9
+    "confidence": 87.3
   },
   "raw_inputs": {
     "overview": {
       "date": "2026-12-01",
-      "total_turnover": 2323744374600.0,
-      "market_turnover_rate": 2.2667,
-      "total_advances": 4958,
-      "total_declines": 524,
-      "total_unchanged": 97,
-      "advance_ratio": 90.44,
+      "total_turnover": 1899564690600.0,
+      "market_turnover_rate": 1.946,
+      "total_advances": 1533,
+      "total_declines": 3903,
+      "total_unchanged": 141,
+      "advance_ratio": 28.2,
       "indices": {
         "000001": {
           "code": "000001",
           "name": "上证指数",
-          "close": 3674.49,
-          "change": 68.0,
-          "pct": 1.89,
-          "volume": 643970960.0,
-          "amount": 2323744374600.0,
-          "total_market_cap_billion": 644783.36
+          "close": 3653.22,
+          "change": -21.27,
+          "pct": -0.58,
+          "volume": 546740435.0,
+          "amount": 1899564690600.0,
+          "total_market_cap_billion": 640655.13
         },
         "399001": {
           "code": "399001",
           "name": "深证成指",
-          "close": 11153.74,
-          "change": 339.72,
-          "pct": 3.14,
-          "volume": 768758791.0,
-          "amount": 1228924110000.0,
-          "total_market_cap_billion": 371221.52
+          "close": 11001.46,
+          "change": -152.28,
+          "pct": -1.37,
+          "volume": 658795161.0,
+          "amount": 1012268430000.0,
+          "total_market_cap_billion": 366536.43
         },
         "399006": {
           "code": "399006",
           "name": "创业板指",
-          "close": 2542.18,
-          "change": 98.22,
-          "pct": 4.02,
-          "volume": 251285653.0,
-          "amount": 648821980000.0,
-          "total_market_cap_billion": 149699.64
+          "close": 2469.09,
+          "change": -73.09,
+          "pct": -2.88,
+          "volume": 204459989.0,
+          "amount": 503982070000.0,
+          "total_market_cap_billion": 146253.77
         },
         "000300": {
           "code": "000300",
           "name": "沪深300",
-          "close": 4114.32,
-          "change": 51.26,
-          "pct": 1.26,
-          "volume": 273424267.0,
-          "amount": 703119400000.0,
-          "total_market_cap_billion": 519262.35
+          "close": 4082.27,
+          "change": -32.05,
+          "pct": -0.78,
+          "volume": 210477345.0,
+          "amount": 507622030000.0,
+          "total_market_cap_billion": 516392.66
         },
         "399303": {
           "code": "399303",
           "name": "国证2000",
-          "close": 8311.42,
-          "change": 371.01,
-          "pct": 4.67,
-          "volume": 455867803.0,
-          "amount": 654581640000.0,
-          "total_market_cap_billion": 160469.27
+          "close": 8196.32,
+          "change": -115.1,
+          "pct": -1.39,
+          "volume": 392457120.0,
+          "amount": 567552580000.0,
+          "total_market_cap_billion": 158403.86
         },
         "000688": {
           "code": "000688",
           "name": "科创50",
-          "close": 1422.0,
-          "change": 75.75,
-          "pct": 5.63,
-          "volume": 16504493.0,
-          "amount": 167405510000.0,
-          "total_market_cap_billion": 52482.3
+          "close": 1371.68,
+          "change": -50.32,
+          "pct": -3.54,
+          "volume": 11336928.0,
+          "amount": 115045500000.0,
+          "total_market_cap_billion": 50793.3
         },
         "399673": {
           "code": "399673",
           "name": "创业板50",
-          "close": 2543.83,
-          "change": 91.31,
-          "pct": 3.72,
-          "volume": 34089213.0,
-          "amount": 238280100000.0,
-          "total_market_cap_billion": 53243.2
+          "close": 2466.36,
+          "change": -77.47,
+          "pct": -3.05,
+          "volume": 25576864.0,
+          "amount": 169265970000.0,
+          "total_market_cap_billion": 51755.6
         },
         "399106": {
           "code": "399106",
           "name": "深证综指",
-          "close": 2099.84,
-          "change": 69.98,
-          "pct": 3.45,
-          "volume": 768758791.0,
-          "amount": 1228924110000.0,
-          "total_market_cap_billion": 371221.52
+          "close": 2073.37,
+          "change": -26.47,
+          "pct": -1.26,
+          "volume": 658795161.0,
+          "amount": 1012268430000.0,
+          "total_market_cap_billion": 366536.43
         }
       },
       "universe": {
         "available": true,
-        "active_count": 5579,
-        "advances": 4958,
-        "declines": 524,
-        "unchanged": 97,
-        "advance_ratio": 90.44,
-        "total_amount": 2346531415698.0,
-        "median_change": 3.022,
-        "cap_weighted_change": 2.376,
-        "median_turnover": 2.605,
-        "p90_turnover": 8.996,
-        "tail_heat_10": 8.3,
-        "tail_heat_15": 3.82,
-        "microcap_spread": 0.728,
-        "limit_up_est": 253,
-        "broken_est": 57,
-        "limit_down_est": 4,
+        "active_count": 5577,
+        "advances": 1533,
+        "declines": 3903,
+        "unchanged": 141,
+        "advance_ratio": 28.2,
+        "total_amount": 1917041409587.0,
+        "median_change": -1.096,
+        "cap_weighted_change": -0.742,
+        "median_turnover": 2.11,
+        "p90_turnover": 7.874,
+        "tail_heat_10": 6.66,
+        "tail_heat_15": 2.89,
+        "microcap_spread": 0.019,
+        "limit_up_est": 81,
+        "broken_est": 83,
+        "limit_down_est": 24,
         "coverage": 1.0,
         "breadth_valid": true
       },
       "breadth_source": "live_cross_section",
-      "csi2000_pct": 4.67,
-      "csi300_pct": 1.26,
-      "microcap_spread": 3.41,
-      "session": "intraday_preview"
+      "csi2000_pct": -1.385,
+      "csi300_pct": -0.779,
+      "microcap_spread": -0.606,
+      "session": "pre_market_briefing"
     },
-    "flow": null,
+    "flow": {
+      "date": "2026-12-01",
+      "main_net": -55659270144.0,
+      "small_net": 46553661440.0,
+      "mid_net": 9105604608.0,
+      "super_net": -27407925248.0,
+      "large_net": -28251344896.0,
+      "divergence": 102212931584.0
+    },
     "margin": {
-      "date": "2026-11-27",
-      "rzye": 2114251899756.0,
-      "rzmre": 183901364868.0,
-      "rzche": 175228375483.0,
-      "rqye": 29483647989.0,
-      "rzrqye": 2143735547745.0,
-      "ltsz": 87966613452844.94,
-      "rzyezb": 2.403471
+      "date": "2026-11-30",
+      "rzye": 2171516822306.0,
+      "rzmre": 274149689654.0,
+      "rzche": 216884767104.0,
+      "rqye": 29998087979.0,
+      "rzrqye": 2201514910285.0,
+      "ltsz": 89949126984324.44,
+      "rzyezb": 2.414161
     },
     "limit_pool": {
       "available": true,
       "estimated": false,
       "date": "2026-12-01",
-      "limit_up_count": 226,
-      "broken_board_count": 34,
-      "limit_down_count": 0,
-      "broken_rate": 13.08,
-      "max_consecutive_board": 8,
+      "limit_up_count": 65,
+      "broken_board_count": 38,
+      "limit_down_count": 16,
+      "broken_rate": 36.89,
+      "max_consecutive_board": 6,
       "source": "Eastmoney push2ex"
     }
   },
