@@ -6,13 +6,13 @@
   "session_mode": "close",
   "session_title": "收盘结算版 · 全市场横截面定稿",
   "revision": "",
-  "updated_at": "2026-12-29T15:32:22.644464+08:00",
-  "updated_at_cst": "2026-12-29 15:32:22 CST",
+  "updated_at": "2026-12-29T23:53:56.283723+08:00",
+  "updated_at_cst": "2026-12-29 23:53:56 CST",
   "scores": {
-    "composite": 47.4,
-    "baoma": 42.0,
+    "composite": 51.1,
+    "baoma": 42.2,
     "novice": 66.3,
-    "retail": 37.2
+    "retail": 46.5
   },
   "confidence": 97.0,
   "coverage": {
@@ -27,11 +27,11 @@
   },
   "signals": {
     "order_flow_imbalance": 37.3,
-    "advance_breadth": 37.7,
+    "advance_breadth": 64.2,
     "liquidity_turnover": 36.3,
     "margin_leverage": 65.8,
     "bias60": 36.0,
-    "turnover_heat": 31.5,
+    "turnover_heat": 32.3,
     "margin_velocity": 12.5,
     "lock_success": 80.0,
     "microcap_premium": 60.1,
@@ -43,8 +43,8 @@
       "retail_ratio_pct": 0.1089
     },
     "breadth": {
-      "advances": 2030,
-      "declines": 3354
+      "advances": 3422,
+      "declines": 1911
     },
     "liquidity": {
       "z": -0.821,
@@ -67,8 +67,8 @@
         "mean60": 1.637
       },
       "tail": {
-        "tail_heat_10_pct": 3.16,
-        "p90_turnover": 4.903
+        "tail_heat_10_pct": 3.41,
+        "p90_turnover": 5.251
       }
     },
     "margin_velocity": {
@@ -81,7 +81,7 @@
     },
     "microcap_premium": {
       "spread_pct": 0.492,
-      "z": 0.422
+      "z": 0.425
     },
     "limit_heat": {
       "limit_up_count": 60,
@@ -101,10 +101,10 @@
         "detail": "small-minus-main net flow / full-market turnover"
       },
       "breadth": {
-        "score": 37.7,
+        "score": 64.2,
         "raw": {
-          "advances": 2030,
-          "declines": 3354
+          "advances": 3422,
+          "declines": 1911
         },
         "available": true,
         "estimated": false,
@@ -145,7 +145,7 @@
         "detail": "BIAS60 with tanh(+-8pp) mapping"
       },
       "turnover_heat": {
-        "score": 31.5,
+        "score": 32.3,
         "raw": {
           "liquidity": {
             "z": -0.821,
@@ -153,8 +153,8 @@
             "mean60": 1.637
           },
           "tail": {
-            "tail_heat_10_pct": 3.16,
-            "p90_turnover": 4.903
+            "tail_heat_10_pct": 3.41,
+            "p90_turnover": 5.251
           }
         },
         "available": true,
@@ -187,7 +187,7 @@
         "score": 60.1,
         "raw": {
           "spread_pct": 0.492,
-          "z": 0.422
+          "z": 0.425
         },
         "available": true,
         "estimated": false,
@@ -235,11 +235,11 @@
     "total_turnover_billion": 11645.6,
     "market_turnover_rate_pct": 1.438,
     "liquidity_z": -0.821,
-    "advances": 2030,
-    "declines": 3354,
-    "unchanged": 195,
-    "advance_ratio_pct": 37.7,
-    "retail_tail_heat_pct": 3.16,
+    "advances": 3422,
+    "declines": 1911,
+    "unchanged": 150,
+    "advance_ratio_pct": 64.17,
+    "retail_tail_heat_pct": 3.41,
     "main_net_flow_billion": 82.74,
     "retail_net_flow_billion": 12.69,
     "flow_divergence_billion": -70.05,
@@ -259,8 +259,8 @@
     "csi2000_pct": 0.8,
     "csi300_pct": 0.31,
     "microcap_spread_pct": 0.492,
-    "active_stocks": 5579,
-    "universe_coverage": 1.0
+    "active_stocks": 5483,
+    "universe_coverage": 0.982
   },
   "indices_overview": {
     "000001": {
@@ -270,8 +270,8 @@
       "change": 8.83,
       "pct": 0.25,
       "volume": 400978698.0,
-      "amount": 1164560130000.0,
-      "total_market_cap_billion": 623997.06
+      "amount": 1164560129900.0,
+      "total_market_cap_billion": 623996.91
     },
     "399001": {
       "code": "399001",
@@ -281,7 +281,7 @@
       "pct": 0.42,
       "volume": 483071637.0,
       "amount": 636392320000.0,
-      "total_market_cap_billion": 347524.15
+      "total_market_cap_billion": 347524.09
     },
     "399006": {
       "code": "399006",
@@ -341,10 +341,10 @@
       "pct": 0.55,
       "volume": 483071637.0,
       "amount": 636392320000.0,
-      "total_market_cap_billion": 347524.12
+      "total_market_cap_billion": 347524.09
     }
   },
-  "breadth_source": "last_finalized_cross_section",
+  "breadth_source": "live_cross_section",
   "categories": [
     "科技与数字经济",
     "高端制造与军工",
@@ -362,7 +362,7 @@
       "subtitle": "银行 · 保险 · 证券",
       "available": true,
       "pct": 1.95,
-      "heat": 67.2,
+      "heat": 68.1,
       "net_inflow_billion": 56.11,
       "flow_quality": "aggregate",
       "tag": "资金流入",
@@ -397,7 +397,7 @@
       "subtitle": "设备 · 材料 · 芯片设计",
       "available": true,
       "pct": 0.99,
-      "heat": 60.3,
+      "heat": 61.3,
       "net_inflow_billion": 137.59,
       "flow_quality": "aggregate",
       "tag": "资金流入",
@@ -432,7 +432,7 @@
       "subtitle": "CPO · PCB · AI服务器",
       "available": true,
       "pct": 1.91,
-      "heat": 92.0,
+      "heat": 92.3,
       "net_inflow_billion": 171.33,
       "flow_quality": "aggregate",
       "tag": "资金流入",
@@ -452,7 +452,7 @@
       "subtitle": "机器人 · 军工 · 机械",
       "available": true,
       "pct": 1.0,
-      "heat": 49.6,
+      "heat": 50.6,
       "net_inflow_billion": 25.38,
       "flow_quality": "aggregate",
       "tag": "资金流入",
@@ -485,7 +485,7 @@
       "subtitle": "白酒 · 食品 · 创新药 · 器械",
       "available": true,
       "pct": 1.37,
-      "heat": 63.8,
+      "heat": 65.3,
       "net_inflow_billion": 71.56,
       "flow_quality": "aggregate",
       "tag": "资金流入",
@@ -588,8 +588,8 @@
       "leader_name": "信维通信",
       "leader_code": "sz300136",
       "source": "Sina",
-      "sector_heat": 89.3,
-      "retail_sentiment": 81.7,
+      "sector_heat": 90.3,
+      "retail_sentiment": 85.0,
       "flow_intensity_pct": 8.402,
       "tag": "资金回流做多",
       "tag_class": "tag-bull",
@@ -620,8 +620,8 @@
       "leader_name": "深桑达Ａ",
       "leader_code": "sz000032",
       "source": "Sina",
-      "sector_heat": 84.0,
-      "retail_sentiment": 78.3,
+      "sector_heat": 85.0,
+      "retail_sentiment": 81.7,
       "flow_intensity_pct": 7.695,
       "tag": "资金回流做多",
       "tag_class": "tag-bull",
@@ -684,8 +684,8 @@
       "leader_name": "众生药业",
       "leader_code": "sz002317",
       "source": "Sina",
-      "sector_heat": 76.2,
-      "retail_sentiment": 75.0,
+      "sector_heat": 77.2,
+      "retail_sentiment": 78.3,
       "flow_intensity_pct": 7.585,
       "tag": "资金回流做多",
       "tag_class": "tag-bull",
@@ -716,8 +716,8 @@
       "leader_name": "雷柏科技",
       "leader_code": "sz002577",
       "source": "Sina",
-      "sector_heat": 71.0,
-      "retail_sentiment": 48.3,
+      "sector_heat": 72.0,
+      "retail_sentiment": 51.7,
       "flow_intensity_pct": 3.409,
       "tag": "资金回流做多",
       "tag_class": "tag-bull",
@@ -748,8 +748,8 @@
       "leader_name": "通策医疗",
       "leader_code": "sh600763",
       "source": "Sina",
-      "sector_heat": 68.0,
-      "retail_sentiment": 65.0,
+      "sector_heat": 69.8,
+      "retail_sentiment": 68.3,
       "flow_intensity_pct": 5.49,
       "tag": "资金回流做多",
       "tag_class": "tag-bull",
@@ -780,8 +780,8 @@
       "leader_name": "菲菱科思",
       "leader_code": "sz301191",
       "source": "Sina",
-      "sector_heat": 63.2,
-      "retail_sentiment": 55.0,
+      "sector_heat": 64.2,
+      "retail_sentiment": 58.3,
       "flow_intensity_pct": 4.267,
       "tag": "资金回流做多",
       "tag_class": "tag-bull",
@@ -812,46 +812,14 @@
       "leader_name": "中迪投资",
       "leader_code": "sz000609",
       "source": "Sina",
-      "sector_heat": 61.7,
-      "retail_sentiment": 58.3,
+      "sector_heat": 63.5,
+      "retail_sentiment": 61.7,
       "flow_intensity_pct": 4.805,
       "tag": "资金回流做多",
       "tag_class": "tag-bull",
       "main_net_billion": null,
       "retail_net_billion": null,
       "net_inflow_billion": 8.94
-    },
-    {
-      "id": "ev_vehicles",
-      "name": "新能源整车制造",
-      "category": "新能源与汽车",
-      "description": "纯电与插电混动乘用车整车制造、品牌高端化与全球出海。",
-      "typical_companies": [
-        "比亚迪",
-        "赛力斯",
-        "长城汽车"
-      ],
-      "available": true,
-      "provider_board": "汽车制造",
-      "match_keyword": "汽车制造",
-      "pct": 0.731,
-      "turnover": 131.144,
-      "amount": 25358641761.3,
-      "main_net": null,
-      "retail_net": null,
-      "net_inflow": 2504248253.96,
-      "flow_quality": "aggregate",
-      "leader_name": "精锻科技",
-      "leader_code": "sz300258",
-      "source": "Sina",
-      "sector_heat": 58.0,
-      "retail_sentiment": 88.3,
-      "flow_intensity_pct": 9.875,
-      "tag": "资金回流做多",
-      "tag_class": "tag-bull",
-      "main_net_billion": null,
-      "retail_net_billion": null,
-      "net_inflow_billion": 25.04
     },
     {
       "id": "basic_chemicals",
@@ -876,8 +844,8 @@
       "leader_name": "瑞丰高材",
       "leader_code": "sz300243",
       "source": "Sina",
-      "sector_heat": 56.8,
-      "retail_sentiment": 38.3,
+      "sector_heat": 57.8,
+      "retail_sentiment": 41.7,
       "flow_intensity_pct": 2.324,
       "tag": "资金回流做多",
       "tag_class": "tag-bull",
@@ -908,8 +876,8 @@
       "leader_name": "老白干酒",
       "leader_code": "sh600559",
       "source": "Sina",
-      "sector_heat": 55.3,
-      "retail_sentiment": 71.7,
+      "sector_heat": 57.2,
+      "retail_sentiment": 75.0,
       "flow_intensity_pct": 6.632,
       "tag": "资金回流做多",
       "tag_class": "tag-bull",
@@ -940,8 +908,8 @@
       "leader_name": "北玻股份",
       "leader_code": "sz002613",
       "source": "Sina",
-      "sector_heat": 53.3,
-      "retail_sentiment": 45.0,
+      "sector_heat": 54.3,
+      "retail_sentiment": 48.3,
       "flow_intensity_pct": 3.117,
       "tag": "资金回流做多",
       "tag_class": "tag-bull",
@@ -972,14 +940,46 @@
       "leader_name": "爱司凯",
       "leader_code": "sz300521",
       "source": "Sina",
-      "sector_heat": 49.8,
-      "retail_sentiment": 51.7,
+      "sector_heat": 50.8,
+      "retail_sentiment": 55.0,
       "flow_intensity_pct": 3.912,
       "tag": "资金回流做多",
       "tag_class": "tag-bull",
       "main_net_billion": null,
       "retail_net_billion": null,
       "net_inflow_billion": 27.74
+    },
+    {
+      "id": "banking",
+      "name": "银行与高股息资产",
+      "category": "金融地产基建",
+      "description": "大型国有商业银行与优质零售银行，全市场股息率与稳健价值压舱石。",
+      "typical_companies": [
+        "工商银行",
+        "招商银行",
+        "农业银行"
+      ],
+      "available": true,
+      "provider_board": "货币金融服务",
+      "match_keyword": "货币金融服务",
+      "pct": 0.84,
+      "turnover": 30.532,
+      "amount": 35091210923.3,
+      "main_net": null,
+      "retail_net": null,
+      "net_inflow": 2219342410.56,
+      "flow_quality": "aggregate",
+      "leader_name": "浦发银行",
+      "leader_code": "sh600000",
+      "source": "Sina",
+      "sector_heat": 46.8,
+      "retail_sentiment": 71.7,
+      "flow_intensity_pct": 6.324,
+      "tag": "资金回流做多",
+      "tag_class": "tag-bull",
+      "main_net_billion": null,
+      "retail_net_billion": null,
+      "net_inflow_billion": 22.19
     },
     {
       "id": "infrastructure",
@@ -1014,38 +1014,6 @@
       "net_inflow_billion": -0.33
     },
     {
-      "id": "banking",
-      "name": "银行与高股息资产",
-      "category": "金融地产基建",
-      "description": "大型国有商业银行与优质零售银行，全市场股息率与稳健价值压舱石。",
-      "typical_companies": [
-        "工商银行",
-        "招商银行",
-        "农业银行"
-      ],
-      "available": true,
-      "provider_board": "货币金融服务",
-      "match_keyword": "货币金融服务",
-      "pct": 0.84,
-      "turnover": 30.532,
-      "amount": 35091210923.3,
-      "main_net": null,
-      "retail_net": null,
-      "net_inflow": 2219342410.56,
-      "flow_quality": "aggregate",
-      "leader_name": "浦发银行",
-      "leader_code": "sh600000",
-      "source": "Sina",
-      "sector_heat": 45.0,
-      "retail_sentiment": 68.3,
-      "flow_intensity_pct": 6.324,
-      "tag": "资金回流做多",
-      "tag_class": "tag-bull",
-      "main_net_billion": null,
-      "retail_net_billion": null,
-      "net_inflow_billion": 22.19
-    },
-    {
       "id": "baijiu",
       "name": "白酒与高端酒类",
       "category": "消费",
@@ -1068,8 +1036,8 @@
       "leader_name": "会稽山",
       "leader_code": "sh601579",
       "source": "Sina",
-      "sector_heat": 43.3,
-      "retail_sentiment": 85.0,
+      "sector_heat": 45.2,
+      "retail_sentiment": 88.3,
       "flow_intensity_pct": 9.369,
       "tag": "资金回流做多",
       "tag_class": "tag-bull",
@@ -1132,8 +1100,8 @@
       "leader_name": "罗 牛 山",
       "leader_code": "sz000735",
       "source": "Sina",
-      "sector_heat": 38.3,
-      "retail_sentiment": 61.7,
+      "sector_heat": 40.2,
+      "retail_sentiment": 65.0,
       "flow_intensity_pct": 5.29,
       "tag": "资金回流做多",
       "tag_class": "tag-bull",
@@ -1164,8 +1132,8 @@
       "leader_name": "中国长城",
       "leader_code": "sz000066",
       "source": "Sina",
-      "sector_heat": 35.7,
-      "retail_sentiment": 41.7,
+      "sector_heat": 36.7,
+      "retail_sentiment": 45.0,
       "flow_intensity_pct": 2.842,
       "tag": "中性整理蓄势",
       "tag_class": "tag-neutral",
@@ -1196,8 +1164,8 @@
       "leader_name": "赤峰黄金",
       "leader_code": "sh600988",
       "source": "Sina",
-      "sector_heat": 34.7,
-      "retail_sentiment": 35.0,
+      "sector_heat": 36.5,
+      "retail_sentiment": 38.3,
       "flow_intensity_pct": 1.954,
       "tag": "资金回流做多",
       "tag_class": "tag-bull",
@@ -1228,14 +1196,78 @@
       "leader_name": "积成电子",
       "leader_code": "sz002339",
       "source": "Sina",
-      "sector_heat": 28.8,
-      "retail_sentiment": 31.7,
+      "sector_heat": 30.7,
+      "retail_sentiment": 35.0,
       "flow_intensity_pct": 0.988,
       "tag": "中性整理蓄势",
       "tag_class": "tag-neutral",
       "main_net_billion": null,
       "retail_net_billion": null,
       "net_inflow_billion": 0.68
+    },
+    {
+      "id": "ev_vehicles",
+      "name": "新能源整车制造",
+      "category": "新能源与汽车",
+      "description": "纯电与插电混动乘用车整车制造、品牌高端化与全球出海。",
+      "typical_companies": [
+        "比亚迪",
+        "赛力斯",
+        "长城汽车"
+      ],
+      "available": true,
+      "provider_board": "新能源车",
+      "match_keyword": "新能源车",
+      "pct": 0.71,
+      "turnover": 1.83,
+      "amount": 188972440114.0,
+      "main_net": 1466340608.0,
+      "retail_net": -470224896.0,
+      "net_inflow": 1466340608.0,
+      "flow_quality": "order_flow",
+      "leader_name": "东山精密",
+      "leader_code": "002384",
+      "source": "Eastmoney",
+      "sector_heat": 29.2,
+      "retail_sentiment": 28.3,
+      "flow_intensity_pct": 0.776,
+      "tag": "中性整理蓄势",
+      "tag_class": "tag-neutral",
+      "main_net_billion": 14.66,
+      "retail_net_billion": -4.7,
+      "net_inflow_billion": 14.66
+    },
+    {
+      "id": "power_utilities",
+      "name": "电力运营与绿色电力",
+      "category": "资源化工与公用",
+      "description": "三峡巨型水电群稳健现金流资产、沿海基荷核电机组与大容量清洁煤电。",
+      "typical_companies": [
+        "长江电力",
+        "中国核电",
+        "华能国际"
+      ],
+      "available": true,
+      "provider_board": "电力、供水供气业",
+      "match_keyword": "电力、供水供气业",
+      "pct": 0.391,
+      "turnover": 23.357,
+      "amount": 2792386835.002,
+      "main_net": null,
+      "retail_net": null,
+      "net_inflow": 22688719.798,
+      "flow_quality": "aggregate",
+      "leader_name": "三峡水利",
+      "leader_code": "sh600116",
+      "source": "Sina",
+      "sector_heat": 25.0,
+      "retail_sentiment": 31.7,
+      "flow_intensity_pct": 0.813,
+      "tag": "中性整理蓄势",
+      "tag_class": "tag-neutral",
+      "main_net_billion": null,
+      "retail_net_billion": null,
+      "net_inflow_billion": 0.23
     },
     {
       "id": "home_appliances",
@@ -1270,36 +1302,36 @@
       "net_inflow_billion": -4.05
     },
     {
-      "id": "power_utilities",
-      "name": "电力运营与绿色电力",
-      "category": "资源化工与公用",
-      "description": "三峡巨型水电群稳健现金流资产、沿海基荷核电机组与大容量清洁煤电。",
+      "id": "aerospace_defense",
+      "name": "航空航天与国防军工",
+      "category": "高端制造与军工",
+      "description": "先进战机、航空发动机、航天装备及低空飞行器军民两用供应链。",
       "typical_companies": [
-        "长江电力",
-        "中国核电",
-        "华能国际"
+        "中航沈飞",
+        "中航光电",
+        "航发动力"
       ],
       "available": true,
-      "provider_board": "电力、供水供气业",
-      "match_keyword": "电力、供水供气业",
-      "pct": 0.391,
-      "turnover": 23.357,
-      "amount": 2792386835.002,
+      "provider_board": "铁路、船舶、航空",
+      "match_keyword": "铁路、船舶、航空",
+      "pct": 0.159,
+      "turnover": 74.986,
+      "amount": 10853498261.717999,
       "main_net": null,
       "retail_net": null,
-      "net_inflow": 22688719.798,
+      "net_inflow": 51405507.262,
       "flow_quality": "aggregate",
-      "leader_name": "三峡水利",
-      "leader_code": "sh600116",
+      "leader_name": "立航科技",
+      "leader_code": "sh603261",
       "source": "Sina",
-      "sector_heat": 23.2,
-      "retail_sentiment": 28.3,
-      "flow_intensity_pct": 0.813,
+      "sector_heat": 23.3,
+      "retail_sentiment": 25.0,
+      "flow_intensity_pct": 0.474,
       "tag": "中性整理蓄势",
       "tag_class": "tag-neutral",
       "main_net_billion": null,
       "retail_net_billion": null,
-      "net_inflow_billion": 0.23
+      "net_inflow_billion": 0.51
     },
     {
       "id": "metals_rare_earth",
@@ -1334,38 +1366,6 @@
       "net_inflow_billion": -4.85
     },
     {
-      "id": "aerospace_defense",
-      "name": "航空航天与国防军工",
-      "category": "高端制造与军工",
-      "description": "先进战机、航空发动机、航天装备及低空飞行器军民两用供应链。",
-      "typical_companies": [
-        "中航沈飞",
-        "中航光电",
-        "航发动力"
-      ],
-      "available": true,
-      "provider_board": "铁路、船舶、航空",
-      "match_keyword": "铁路、船舶、航空",
-      "pct": 0.159,
-      "turnover": 74.986,
-      "amount": 10853498261.717999,
-      "main_net": null,
-      "retail_net": null,
-      "net_inflow": 51405507.262,
-      "flow_quality": "aggregate",
-      "leader_name": "立航科技",
-      "leader_code": "sh603261",
-      "source": "Sina",
-      "sector_heat": 22.5,
-      "retail_sentiment": 25.0,
-      "flow_intensity_pct": 0.474,
-      "tag": "中性整理蓄势",
-      "tag_class": "tag-neutral",
-      "main_net_billion": null,
-      "retail_net_billion": null,
-      "net_inflow_billion": 0.51
-    },
-    {
       "id": "lithium_battery",
       "name": "锂电池与新型储能",
       "category": "新能源与汽车",
@@ -1388,7 +1388,7 @@
       "leader_name": "国机通用",
       "leader_code": "sh600444",
       "source": "Sina",
-      "sector_heat": 16.0,
+      "sector_heat": 16.8,
       "retail_sentiment": 5.0,
       "flow_intensity_pct": -4.843,
       "tag": "资金流出承压",
@@ -1420,7 +1420,7 @@
       "leader_name": "百邦科技",
       "leader_code": "sz300736",
       "source": "Sina",
-      "sector_heat": 15.2,
+      "sector_heat": 16.0,
       "retail_sentiment": 1.7,
       "flow_intensity_pct": -30.408,
       "tag": "资金流出承压",
@@ -1452,7 +1452,7 @@
       "leader_name": "天威视讯",
       "leader_code": "sz002238",
       "source": "Sina",
-      "sector_heat": 6.2,
+      "sector_heat": 7.0,
       "retail_sentiment": 8.3,
       "flow_intensity_pct": -2.686,
       "tag": "资金流出承压",
@@ -1499,21 +1499,21 @@
         "status": "ok",
         "source": "Tencent newkline",
         "date": "2026-12-29",
-        "detail": "181 trading days"
+        "detail": "180 trading days"
       },
       {
         "name": "sectors",
         "status": "partial",
         "source": "Eastmoney+Sina",
         "date": "2026-12-29",
-        "detail": "100 EM + 383 Sina; flow=order_flow"
+        "detail": "200 EM + 383 Sina; flow=order_flow"
       },
       {
         "name": "universe",
         "status": "partial",
         "source": "Sina",
         "date": "2026-12-29",
-        "detail": "coverage=81.9%, failed_pages=10"
+        "detail": "coverage=98.2%, failed_pages=1"
       }
     ],
     "missing_factors": [],
@@ -1527,12 +1527,12 @@
   "raw_inputs": {
     "overview": {
       "date": "2026-12-29",
-      "total_turnover": 1164560130000.0,
+      "total_turnover": 1164560129900.0,
       "market_turnover_rate": 1.4375,
-      "total_advances": 2030,
-      "total_declines": 3354,
-      "total_unchanged": 195,
-      "advance_ratio": 37.7,
+      "total_advances": 3422,
+      "total_declines": 1911,
+      "total_unchanged": 150,
+      "advance_ratio": 64.17,
       "indices": {
         "000001": {
           "code": "000001",
@@ -1541,8 +1541,8 @@
           "change": 8.83,
           "pct": 0.25,
           "volume": 400978698.0,
-          "amount": 1164560130000.0,
-          "total_market_cap_billion": 623997.06
+          "amount": 1164560129900.0,
+          "total_market_cap_billion": 623996.91
         },
         "399001": {
           "code": "399001",
@@ -1552,7 +1552,7 @@
           "pct": 0.42,
           "volume": 483071637.0,
           "amount": 636392320000.0,
-          "total_market_cap_billion": 347524.15
+          "total_market_cap_billion": 347524.09
         },
         "399006": {
           "code": "399006",
@@ -1612,31 +1612,31 @@
           "pct": 0.55,
           "volume": 483071637.0,
           "amount": 636392320000.0,
-          "total_market_cap_billion": 347524.12
+          "total_market_cap_billion": 347524.09
         }
       },
       "universe": {
         "available": true,
-        "active_count": 5579,
-        "advances": 2030,
-        "declines": 3354,
-        "unchanged": 195,
-        "advance_ratio": 37.7,
-        "total_amount": 1140720019977.0,
-        "median_change": -0.505,
-        "cap_weighted_change": -0.152,
-        "median_turnover": 1.438,
-        "p90_turnover": 4.903,
-        "tail_heat_10": 3.16,
-        "tail_heat_15": 1.56,
-        "microcap_spread": -0.77,
-        "limit_up_est": 61,
-        "broken_est": 39,
-        "limit_down_est": 74,
-        "coverage": 1.0,
+        "active_count": 5483,
+        "advances": 3422,
+        "declines": 1911,
+        "unchanged": 150,
+        "advance_ratio": 64.17,
+        "total_amount": 1148006952738.0,
+        "median_change": 0.558,
+        "cap_weighted_change": 0.329,
+        "median_turnover": 1.422,
+        "p90_turnover": 5.251,
+        "tail_heat_10": 3.41,
+        "tail_heat_15": 1.72,
+        "microcap_spread": 0.862,
+        "limit_up_est": 81,
+        "broken_est": 34,
+        "limit_down_est": 34,
+        "coverage": 0.982,
         "breadth_valid": true
       },
-      "breadth_source": "last_finalized_cross_section",
+      "breadth_source": "live_cross_section",
       "csi2000_pct": 0.801,
       "csi300_pct": 0.309,
       "microcap_spread": 0.492,
