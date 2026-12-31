@@ -3,18 +3,18 @@
   "version": "2.1_quant",
   "market_date": "2026-12-30",
   "data_status": "finalized",
-  "session_mode": "close",
-  "session_title": "收盘结算版 · 全市场横截面定稿",
-  "revision": "",
-  "updated_at": "2026-12-30T23:24:22.901798+08:00",
-  "updated_at_cst": "2026-12-30 23:24:22 CST",
+  "session_mode": "pre_market_briefing",
+  "session_title": "盘前晨报 · 上一交易日收盘定稿 + 两融清算校准",
+  "revision": "margin_settlement",
+  "updated_at": "2026-12-31T15:02:50.726777+08:00",
+  "updated_at_cst": "2026-12-31 15:02:50 CST",
   "scores": {
-    "composite": 50.7,
-    "baoma": 51.4,
-    "novice": 39.5,
+    "composite": 50.0,
+    "baoma": 48.5,
+    "novice": 40.0,
     "retail": 58.5
   },
-  "confidence": 97.0,
+  "confidence": 100.0,
   "coverage": {
     "retail": 1.0,
     "baoma": 1.0,
@@ -22,19 +22,19 @@
   },
   "estimated": {
     "retail": false,
-    "baoma": true,
+    "baoma": false,
     "novice": false
   },
   "signals": {
     "order_flow_imbalance": 94.8,
     "advance_breadth": 24.8,
     "liquidity_turnover": 47.6,
-    "margin_leverage": 82.5,
+    "margin_leverage": 74.2,
     "bias60": 40.1,
     "turnover_heat": 39.7,
-    "margin_velocity": 16.9,
+    "margin_velocity": 17.2,
     "lock_success": 69.5,
-    "microcap_premium": 10.0,
+    "microcap_premium": 11.6,
     "limit_up_heat": 32.6
   },
   "raw_signals": {
@@ -52,9 +52,9 @@
       "mean60": 1.6394
     },
     "margin_leverage": {
-      "margin_buy_ratio_pct": 9.729,
+      "margin_buy_ratio_pct": 9.458,
       "history_n": 60,
-      "margin_date": "2026-12-29"
+      "margin_date": "2026-12-30"
     },
     "bias60": {
       "bias60_pct": -1.605,
@@ -72,8 +72,8 @@
       }
     },
     "margin_velocity": {
-      "margin_velocity_5d_pct": -1.596,
-      "base_date": "2026-12-22"
+      "margin_velocity_5d_pct": -1.568,
+      "base_date": "2026-12-23"
     },
     "lock_success": {
       "broken_rate_pct": 30.51,
@@ -81,7 +81,7 @@
     },
     "microcap_premium": {
       "spread_pct": -2.5,
-      "z": -2.181
+      "z": -1.945
     },
     "limit_heat": {
       "limit_up_count": 41,
@@ -124,15 +124,15 @@
     },
     "baoma": {
       "margin": {
-        "score": 82.5,
+        "score": 74.2,
         "raw": {
-          "margin_buy_ratio_pct": 9.729,
+          "margin_buy_ratio_pct": 9.458,
           "history_n": 60,
-          "margin_date": "2026-12-29"
+          "margin_date": "2026-12-30"
         },
         "available": true,
-        "estimated": true,
-        "detail": "rolling percentile (60d); stale 1d"
+        "estimated": false,
+        "detail": "rolling percentile (60d)"
       },
       "bias": {
         "score": 40.1,
@@ -162,10 +162,10 @@
         "detail": "60% liquidity z + 40% turnover tail heat"
       },
       "margin_velocity": {
-        "score": 16.9,
+        "score": 17.2,
         "raw": {
-          "margin_velocity_5d_pct": -1.596,
-          "base_date": "2026-12-22"
+          "margin_velocity_5d_pct": -1.568,
+          "base_date": "2026-12-23"
         },
         "available": true,
         "estimated": false,
@@ -184,10 +184,10 @@
         "detail": "100 - broken-board rate"
       },
       "spread": {
-        "score": 10.0,
+        "score": 11.6,
         "raw": {
           "spread_pct": -2.5,
-          "z": -2.181
+          "z": -1.945
         },
         "available": true,
         "estimated": false,
@@ -227,7 +227,7 @@
     "level": "neutral",
     "tag": "情绪平衡 / 常态博弈",
     "badge_class": "badge-primary",
-    "summary": "多空力量相对均衡，主力与散户资金流动处于正常区间，板块轮动分化，重在结构性精选。",
+    "summary": "多空力量相对均衡，主力与散户资金流动处于正常区间，板块轮动分化，重在结构性精选。 已用 2026-12-30 两融清算数据校准。",
     "action": "中性均衡 · 聚焦主线低吸",
     "confidence_warning": false
   },
@@ -244,11 +244,11 @@
     "retail_net_flow_billion": 157.33,
     "flow_divergence_billion": 322.79,
     "flow_available": true,
-    "margin_balance_billion": 21591.32,
-    "margin_buy_billion": 1133.03,
-    "margin_buy_ratio_pct": 9.729,
-    "margin_date": "2026-12-29",
-    "margin_stale_days": 1,
+    "margin_balance_billion": 21510.17,
+    "margin_buy_billion": 1182.47,
+    "margin_buy_ratio_pct": 9.458,
+    "margin_date": "2026-12-30",
+    "margin_stale_days": 0,
     "limit_up_count": 41,
     "broken_board_count": 18,
     "limit_down_count": 47,
@@ -470,7 +470,7 @@
       "subtitle": "微盘 · 涨停 · 炸板",
       "available": true,
       "pct": -2.5,
-      "heat": 39.5,
+      "heat": 40.0,
       "net_inflow_billion": null,
       "flow_quality": "none",
       "tag": "投机降温",
@@ -1491,7 +1491,7 @@
         "name": "margin",
         "status": "ok",
         "source": "Eastmoney datacenter",
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "detail": ""
       },
       {
@@ -1522,7 +1522,7 @@
       "baoma": 1.0,
       "novice": 1.0
     },
-    "confidence": 97.0
+    "confidence": 100.0
   },
   "raw_inputs": {
     "overview": {
@@ -1652,14 +1652,14 @@
       "divergence": 32278819072.0
     },
     "margin": {
-      "date": "2026-12-29",
-      "rzye": 2159132159279.0,
-      "rzmre": 113303328562.0,
-      "rzche": 114177981922.0,
-      "rqye": 29707721851.0,
-      "rzrqye": 2188839881130.0,
-      "ltsz": 86582020709058.97,
-      "rzyezb": 2.493742
+      "date": "2026-12-30",
+      "rzye": 2151016509806.0,
+      "rzmre": 118247456242.0,
+      "rzche": 126363105715.0,
+      "rqye": 29918195261.0,
+      "rzrqye": 2180934705067.0,
+      "ltsz": 86840236528707.69,
+      "rzyezb": 2.476981
     },
     "limit_pool": {
       "available": true,
