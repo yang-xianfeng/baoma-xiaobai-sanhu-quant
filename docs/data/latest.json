@@ -3,15 +3,15 @@
   "version": "2.1_quant",
   "market_date": "2026-12-31",
   "data_status": "finalized",
-  "session_mode": "close",
-  "session_title": "收盘结算版 · 全市场横截面定稿",
+  "session_mode": "holiday_review",
+  "session_title": "节假日复盘 · 最近交易日定稿",
   "revision": "",
-  "updated_at": "2026-12-31T23:32:24.699963+08:00",
-  "updated_at_cst": "2026-12-31 23:32:24 CST",
+  "updated_at": "2027-01-01T15:27:03.076871+08:00",
+  "updated_at_cst": "2027-01-01 15:27:03 CST",
   "scores": {
-    "composite": 55.4,
+    "composite": 55.6,
     "baoma": 50.0,
-    "novice": 75.6,
+    "novice": 76.5,
     "retail": 44.2
   },
   "confidence": 97.0,
@@ -34,7 +34,7 @@
     "turnover_heat": 39.1,
     "margin_velocity": 17.2,
     "lock_success": 81.0,
-    "microcap_premium": 74.6,
+    "microcap_premium": 77.0,
     "limit_up_heat": 68.4
   },
   "raw_signals": {
@@ -81,7 +81,7 @@
     },
     "microcap_premium": {
       "spread_pct": 1.443,
-      "z": 0.909
+      "z": 1.27
     },
     "limit_heat": {
       "limit_up_count": 77,
@@ -184,10 +184,10 @@
         "detail": "100 - broken-board rate"
       },
       "spread": {
-        "score": 74.6,
+        "score": 77.0,
         "raw": {
           "spread_pct": 1.443,
-          "z": 0.909
+          "z": 1.27
         },
         "available": true,
         "estimated": false,
@@ -470,7 +470,7 @@
       "subtitle": "微盘 · 涨停 · 炸板",
       "available": true,
       "pct": 1.44,
-      "heat": 75.6,
+      "heat": 76.5,
       "net_inflow_billion": null,
       "flow_quality": "none",
       "tag": "投机升温",
@@ -1477,7 +1477,7 @@
         "name": "index_quotes",
         "status": "ok",
         "source": "Tencent",
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "detail": ""
       },
       {
@@ -1505,14 +1505,14 @@
         "name": "sectors",
         "status": "partial",
         "source": "Eastmoney+Sina",
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "detail": "200 EM + 383 Sina; flow=order_flow"
       },
       {
         "name": "universe",
         "status": "ok",
         "source": "Sina",
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "detail": "5583 active stocks"
       }
     ],
@@ -1640,7 +1640,7 @@
       "csi2000_pct": 2.336,
       "csi300_pct": 0.893,
       "microcap_spread": 1.443,
-      "session": "close"
+      "session": "holiday_review"
     },
     "flow": {
       "date": "2026-12-31",
