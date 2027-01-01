@@ -6,12 +6,12 @@
   "session_mode": "holiday_review",
   "session_title": "节假日复盘 · 最近交易日定稿",
   "revision": "",
-  "updated_at": "2027-01-01T15:27:03.076871+08:00",
-  "updated_at_cst": "2027-01-01 15:27:03 CST",
+  "updated_at": "2027-01-01T23:56:28.089118+08:00",
+  "updated_at_cst": "2027-01-01 23:56:28 CST",
   "scores": {
-    "composite": 55.6,
+    "composite": 55.2,
     "baoma": 50.0,
-    "novice": 76.5,
+    "novice": 75.2,
     "retail": 44.2
   },
   "confidence": 97.0,
@@ -34,7 +34,7 @@
     "turnover_heat": 39.1,
     "margin_velocity": 17.2,
     "lock_success": 81.0,
-    "microcap_premium": 77.0,
+    "microcap_premium": 73.5,
     "limit_up_heat": 68.4
   },
   "raw_signals": {
@@ -81,7 +81,7 @@
     },
     "microcap_premium": {
       "spread_pct": 1.443,
-      "z": 1.27
+      "z": 0.739
     },
     "limit_heat": {
       "limit_up_count": 77,
@@ -184,10 +184,10 @@
         "detail": "100 - broken-board rate"
       },
       "spread": {
-        "score": 77.0,
+        "score": 73.5,
         "raw": {
           "spread_pct": 1.443,
-          "z": 1.27
+          "z": 0.739
         },
         "available": true,
         "estimated": false,
@@ -470,7 +470,7 @@
       "subtitle": "微盘 · 涨停 · 炸板",
       "available": true,
       "pct": 1.44,
-      "heat": 76.5,
+      "heat": 75.2,
       "net_inflow_billion": null,
       "flow_quality": "none",
       "tag": "投机升温",
